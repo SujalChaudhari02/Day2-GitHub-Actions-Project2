@@ -1,9 +1,13 @@
 public class test {
 
     public static void main(String[] args) {
-        assert addition(4,5) == 9 ;
-        assert substraction(5,8) == -3 ;
-        assert multiplication(3,4) == 12;
-        assert division(4,2) == 2;
+        cal c = new cal();
+
+        assert c.addition(4,5) == 9 ;
+        assert c.substraction(5,8) == -3 ;
+        assert c.multiplication(3,4) == 12;
+        assert c.division(4,2) == 2;
+
+        System.out.println("All done");
     }
 }
