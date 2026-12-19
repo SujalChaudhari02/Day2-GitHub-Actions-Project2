@@ -45,7 +45,7 @@ jobs:
         run: java -version
 
       - name: Compile Java files
-        run: javac cal.java test.java
+        run: javac src/cal.java src/test.java
 
       - name: Run test cases
-        run: java -ea test
+        run: java -ea -cp src test
